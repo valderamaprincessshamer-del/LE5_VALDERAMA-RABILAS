@@ -1,0 +1,26 @@
+#include <stdio.h>
+
+int main() {
+    int number;
+    int totalSum = 0;
+
+    printf("Enter positive numbers to ADD (zero or negative number to STOP)\n");
+        
+    while (1) { 
+        printf("Enter a number: ");
+        scanf("%d", &number);
+        
+        if (number > 0) {
+            totalSum += number;
+        } else {
+            
+            break;
+          }    
+   }
+    
+    printf("Total sum of positive numbers: %d\n", totalSum);
+    
+    return 0;
+    
+}
+    
